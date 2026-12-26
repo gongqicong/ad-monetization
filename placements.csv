@@ -1,0 +1,6 @@
+placement,kind,estimated,reported,agg_impressions,media_impressions
+A1,matched,6000,4700,100000,99900
+A2,matched,2500,2200,50000,50000
+B1,matched,3200,3000,64000,63980
+B2,matched,1800,1600,36000,36010
+DIRECT,direct,,400,,10000
